@@ -1,21 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MD. Zidan Talukder — Portfolio</title>
-  <link rel="icon" type="image/png" href="robot.png" />
-  <meta name="description"
-    content="Portfolio of MD. Zidan Talukder — Robotics, AI, Signal Processing, Power Electronics." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap"
-    rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   MD. Zidan Talukder — Portfolio
+  </title>
+  <link href="robot.png" rel="icon" type="image/png"/>
+  <meta content="Portfolio of MD. Zidan Talukder — HealthTech, robotics, biomedical signal processing, embedded AI and engineering research." name="description"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
   <script>
-    tailwind.config = {
+   tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
@@ -31,7 +30,7 @@
     }
   </script>
   <style>
-    html {
+   html {
       scroll-behavior: smooth;
     }
 
@@ -138,845 +137,1210 @@
     .doi-chip:hover {
       background: #dbeafe;
     }
+   main section[id], #projects { scroll-margin-top: 85px; }
+    .asset-unavailable { min-height: 140px; background: #f3f4f6; }
+    .asset-unavailable::after { content: "Image unavailable"; color: #9ca3af; font-size: 12px; position: relative; }
+    .nav-link:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #1a56db; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fade-up { animation: none; } }
   </style>
-</head>
-
-<body class="bg-white text-gray-900 antialiased">
-
+ </head>
+ <body class="bg-white text-gray-900 antialiased">
   <!-- NAV -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
-    <div class="max-w-5xl mx-auto px-5">
-      <nav class="flex items-center justify-between py-3">
-        <a href="#home">
-          <img src="robot.png" alt="Zidan Talukder" class="h-12 w-auto" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDI0IDI0Ij48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMiIgZmlsbD0iIzFhNTZkYiIvPjx0ZXh0IHg9IjEyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5aVDwvdGV4dD48L3N2Zz4='">
-        </a>
-        <div class="hidden md:flex items-center gap-1 text-sm font-medium text-gray-500">
-          <a href="#home" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">About</a>
-          <a href="#projects" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">Capstone Research</a>
-          <a href="#experience" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">Experience & Leadership</a>
-          <a href="#pubs" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">Publications</a>
-          <a href="#achievements" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">Achievements</a>
-          <a href="#personal" class="nav-link px-3 py-1.5 rounded-md hover:bg-gray-50">Background</a>
-        </div>
-        <!-- mobile hamburger placeholder -->
-        <button id="menuBtn" class="md:hidden p-2 rounded-md text-gray-500 hover:bg-gray-100">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </nav>
-      <!-- Mobile menu -->
-      <div id="mobileMenu" class="hidden md:hidden pb-3 flex-col gap-1 text-sm font-medium text-gray-600">
-        <a href="#home" class="block px-3 py-2 rounded-md hover:bg-gray-50">About</a>
-        <a href="#projects" class="block px-3 py-2 rounded-md hover:bg-gray-50">Capstone Research</a>
-        <a href="#experience" class="block px-3 py-2 rounded-md hover:bg-gray-50">Experience & Leadership</a>
-        <a href="#pubs" class="block px-3 py-2 rounded-md hover:bg-gray-50">Publications</a>
-        <a href="#achievements" class="block px-3 py-2 rounded-md hover:bg-gray-50">Achievements</a>
-        <a href="#personal" class="block px-3 py-2 rounded-md hover:bg-gray-50">Background</a>
-      </div>
+   <div class="max-w-5xl mx-auto px-5">
+    <nav class="flex items-center justify-between py-3">
+     <a href="#home">
+      <img alt="Zidan Talukder" class="h-12 w-auto" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDI0IDI0Ij48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMiIgZmlsbD0iIzFhNTZkYiIvPjx0ZXh0IHg9IjEyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5aVDwvdGV4dD48L3N2Zz4='" src="robot.png"/>
+     </a>
+     <div class="hidden lg:flex items-center gap-0.5 text-[13px] font-medium text-gray-500">
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#home">
+       About
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#education">
+       Education
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#research">
+       Research
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#leadership">
+       Leadership
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#experience">
+       Experience
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#pubs">
+       Publications
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#achievements">
+       Awards &amp; Grants
+      </a>
+      <a class="nav-link whitespace-nowrap px-2.5 py-1.5 rounded-md hover:bg-gray-50" href="#personal">
+       Skills &amp; Activities
+      </a>
+     </div>
+     <!-- mobile hamburger placeholder -->
+     <button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden p-2 rounded-md text-gray-500 hover:bg-gray-100" id="menuBtn" type="button">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+       <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+      </svg>
+     </button>
+    </nav>
+    <!-- Mobile menu -->
+    <div class="hidden lg:hidden pb-3 flex-col gap-1 text-sm font-medium text-gray-600" id="mobileMenu">
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#home">
+      About
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#education">
+      Education
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#research">
+      Research
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#leadership">
+      Leadership
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#experience">
+      Experience
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#pubs">
+      Publications
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#achievements">
+      Honors &amp; Awards
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#funding">
+      Funding &amp; Grants
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#personal">
+      Technical Skills
+     </a>
+     <a class="block px-3 py-2 rounded-md hover:bg-gray-50" href="#activities">
+      Professional Activities
+     </a>
     </div>
+   </div>
   </header>
-
   <main class="max-w-5xl mx-auto px-5 pb-24">
-
-    <!-- HERO -->
-    <section id="home" class="grid md:grid-cols-5 gap-12 items-center py-16 md:py-20 fade-up">
-      <div class="md:col-span-2 flex justify-center md:justify-start">
-        <div class="relative w-56 md:w-full">
-          <div class="absolute inset-0 rounded-2xl bg-blue-100 translate-x-3 translate-y-3"></div>
-          <img src="Picture1_X.jpg" alt="MD. Zidan Talukder"
-            class="relative w-full rounded-2xl object-cover shadow-sm border border-gray-100" onerror="this.src='https://via.placeholder.com/400x500.png?text=MD.+Zidan+Talukder'">
-        </div>
+   <section class="grid md:grid-cols-5 gap-12 items-center py-16 md:py-20 fade-up" id="home">
+    <div class="md:col-span-2 flex justify-center md:justify-start">
+     <div class="relative w-56 md:w-full">
+      <div class="absolute inset-0 rounded-2xl bg-blue-100 translate-x-3 translate-y-3">
       </div>
-      <div class="md:col-span-3 fade-up fade-up-1">
-        <h1 class="serif text-4xl md:text-5xl leading-tight mb-5 text-gray-900">MD. Zidan<br><em>Talukder</em></h1>
-        <p class="text-gray-500 leading-relaxed mb-3 text-[15px]">
-          I build intelligent systems at the intersection of robust mechatronics and Embodied AI. My foundation spans space autonomy (CanSat) and field robotics, where I engineered a Mars Rover science payload focused on life detection from soil and rock samples. 
-        </p>
-        <p class="text-gray-500 text-[15px] leading-relaxed mb-7">
-          Building on this biological integration and my research in sEMG-controlled prosthetics, my focus is now evolving towards <strong> soft & bio-inspired robotics</strong>. I am passionate about engineering adaptable, biologically informed machines capable of safely interacting with unstructured environments.
-        
-        </p>
-        <div class="flex flex-wrap gap-3">
-          <a href="https://drive.google.com/file/d/1z20UEKb-9ltn-S-wSXEI25ILiuOmzFNY/view?usp=sharing" target="_blank"
-            class="inline-flex items-center gap-2 bg-accent text-white text-sm font-medium px-4 py-2.5 rounded-lg hover:bg-blue-700 transition-colors">
-            <span>📄</span> Curriculum Vitae
-            <span class="opacity-70 text-xs"></span>
-          </a>
-          <a href="https://drive.google.com/file/d/1VkSFmFV4nJXqQtxbAi1pNF7o52orfUJz/view?usp=sharing" target="_blank"
-            class="inline-flex items-center gap-2 bg-gray-50 text-gray-700 text-sm font-medium px-4 py-2.5 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors">
-            🔗 Transcript
-          </a>
-          <a href="https://drive.google.com/file/d/16_YF5sX-jdS2l96_J2gGEecetvfKdnmZ/view?usp=sharing" target="_blank"
-            class=" inline-flex items-center gap-2 bg-gray-50 text-gray-700 text-sm font-medium px-4 py-2.5 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors">
-            🔗 Recommendation
-          </a>
-          <!--
+      <img alt="MD. Zidan Talukder" class="relative w-full rounded-2xl object-cover shadow-sm border border-gray-100" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="Picture1_X.jpg"/>
+     </div>
+    </div>
+    <div class="md:col-span-3 fade-up fade-up-1">
+     <h1 class="serif text-4xl md:text-5xl leading-tight mb-5 text-gray-900">
+      MD. Zidan
+      <br/>
+      <em>
+       Talukder
+      </em>
+     </h1>
+     <p class="text-gray-500 leading-relaxed mb-3 text-[15px]">
+      I am a master’s student in HealthTech at the University of Strasbourg and an ITI HealthTech Fellow. My background is in electrical and electronic engineering, with research and practical experience in mechatronics, biomedical signal processing and embedded AI.
+     </p>
+     <p class="text-gray-500 text-[15px] leading-relaxed mb-7">
+      Building on this foundation, I aim to pursue research in <strong>soft and bio-inspired robotics</strong>. My goal is to explore both the physical design of these robotic systems and the integration of AI to enhance their perception, planning and control capabilities, enabling them to adapt to uncertain and dynamic environments, with a particular focus on healthcare applications.
+     </p>
+     <div class="flex flex-wrap gap-3">
+      <a class="inline-flex items-center gap-2 bg-accent text-white text-sm font-medium px-4 py-2.5 rounded-lg hover:bg-blue-700 transition-colors" href="https://drive.google.com/file/d/1z20UEKb-9ltn-S-wSXEI25ILiuOmzFNY/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+       <span>
+        📄
+       </span>
+       Curriculum Vitae
+       <span class="opacity-70 text-xs">
+       </span>
+      </a>
+      <a class="inline-flex items-center gap-2 bg-gray-50 text-gray-700 text-sm font-medium px-4 py-2.5 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors" href="https://drive.google.com/file/d/1VkSFmFV4nJXqQtxbAi1pNF7o52orfUJz/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+       🔗 Transcript
+      </a>
+      <a class="inline-flex items-center gap-2 bg-gray-50 text-gray-700 text-sm font-medium px-4 py-2.5 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors" href="https://drive.google.com/file/d/16_YF5sX-jdS2l96_J2gGEecetvfKdnmZ/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+       🔗 Recommendation
+      </a>
+      <!--
           <a href="https://drive.google.com/file/d/1e-BK-LIoHOYalHuxkz_nrfV4NPLvYuk0/view?usp=sharing" target="_blank"
             class=" inline-flex items-center gap-2 bg-gray-50 text-gray-700 text-sm font-medium px-4 py-2.5 rounded-lg border border-gray-200 hover:bg-gray-100 transition-colors">
             🎖️ IELTS
           </a>
           -->
+     </div>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="education">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Academic Credentials
+     </h2>
+    </div>
+    <div class="space-y-3">
+     <article class="rounded-2xl border border-gray-100 bg-white p-5 md:p-6 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+       <div>
+        <h3 class="text-lg font-bold text-gray-900 leading-tight">
+         M.Sc. in Imaging, Robotics, and Biomedical Engineering (IRIV) – M1 HealthTech
+        </h3>
+        <p class="text-sm text-gray-600 mt-1">
+         Institute of Information Sciences and Technology for Healthcare · Telecom Physique Strasbourg
+        </p>
+        <p class="text-sm text-gray-600">
+         University of Strasbourg, France
+        </p>
+        <p class="mt-3 text-sm font-medium text-accent">
+         ITI HealthTech Fellow (2026–2027)
+        </p>
+       </div>
+       <span class="self-start text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+        Sep 2026 – Present
+       </span>
+      </div>
+     </article>
+     <article class="rounded-2xl border border-gray-100 bg-white p-5 md:p-6 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+       <div>
+        <h3 class="text-lg font-bold text-gray-900 leading-tight">
+         B.Sc. in Electrical &amp; Electronic Engineering (EEE)
+        </h3>
+        <p class="text-sm text-gray-600 mt-1">
+         United International University (UIU), Dhaka, Bangladesh
+        </p>
+       </div>
+       <span class="self-start text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+        Sep 2018 – Sep 2023
+       </span>
+      </div>
+     </article>
+    </div>
+    <details class="mt-4 rounded-xl border border-gray-100 bg-gray-50/50 p-4">
+     <summary class="text-sm font-medium text-gray-700 cursor-pointer">
+      Selected undergraduate coursework
+     </summary>
+     <div class="flex flex-wrap gap-2 mt-3">
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Calculus 1 &amp;
+              2
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Linear Algebra
+              &amp; Differential Equations
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Fourier &amp;
+              Laplace Transform
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Vector
+              Analysis
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Probability &amp;
+              Statistics
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Structured
+              Programming (C)
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Microprocessor
+              &amp; Interfacing
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       MATLAB
+              Simulation Lab
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Control
+              Systems
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Digital Signal
+              Processing
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Computer
+              Network
+      </span>
+      <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">
+       Biomedical
+              Engineering
+      </span>
+     </div>
+    </details>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="research">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Research Experience
+     </h2>
+    </div>
+    <div class="space-y-5">
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="Solar-Grid PCB Design" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="cooking_pcb.jpg"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div>
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          Research Assistant
+          <span class="text-gray-400 font-normal ml-1">
+           | Hybrid Solar–Grid Electric Cooking System
+          </span>
+         </h3>
+         <p class="text-sm font-medium text-gray-600 mt-1">
+          United International University &amp; Tearfund
+         </p>
         </div>
+        <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+         Oct 2024 – Aug 2025
+        </span>
+       </div>
+       <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://drive.google.com/file/d/1roeL_V-Q1eG4QfAHl5bZfgGP9Uteaobo/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📜 Certificate
+        </a>
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="Hybrid_Solar_Grid_Technical_Report.pdf" rel="noopener noreferrer" target="_blank">
+         📄 Technical Report
+        </a>
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://drive.google.com/file/d/135jboxuW9K8TOysFCTkEOppDZABA6ubR/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📷 Field Video
+        </a>
+       </div>
       </div>
-    </section>
-
-    <div class="border-t border-gray-100"></div>
-
-    <!-- CAPSTONE (Projects Section) -->
-    <section id="projects" class="pt-16 pb-10">
-      <div class="section-line pt-5 mb-10">
-        <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">Capstone Research Project</h2>
+     </div>
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="BCI Signal Processing Pipeline" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="EEG_GM.png"/>
       </div>
-
-      <div class="rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-        <div class="sm:w-44 md:w-52 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 180px;">
-          <img src="prosthetic_demo.gif" alt="sEMG Prosthetic Hand" class="w-full h-full object-contain rounded-lg" onerror="this.src='https://via.placeholder.com/400x300.png?text=sEMG+Hand'">
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div>
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          Research Intern
+          <span class="text-gray-400 font-normal ml-1">
+           | EEG Signal Processing &amp; BCI
+          </span>
+         </h3>
+         <p class="text-sm font-medium text-gray-600 mt-1">
+          UIU Institute for Advanced Research (IAR)
+         </p>
         </div>
-        <div class="flex flex-col flex-1 p-5 md:p-6 gap-3">
-          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-            <div class="flex flex-col gap-1">
-              <h3 class="text-lg font-semibold text-gray-900 leading-tight">sEMG Signal-based Prosthetic Hand Control
-                using Embedded ML (TinyML) with Deep Neural Network</h3>
-              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500 mt-1">
-                <span>Dept. of EEE, UIU</span>
-                <span class="text-gray-300">|</span>
-                <span>Spring 2023</span>
-                <span class="text-gray-300">|</span>
-                <span>Arduino Nano 33 BLE &middot; Edge Impulse &middot; C++</span>
-              </div>
-            </div>
-            <span class="self-start flex-shrink-0 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-blue-100 whitespace-nowrap">
-              🎖️ Best Capstone Award
-            </span>
-          </div>
-          <div class="flex flex-wrap items-center gap-4 mt-auto pt-4 border-t border-gray-50 text-sm">
-            <a href="https://drive.google.com/file/d/132cstOZ9nX1ZSxNKcEOl8y5JiLyCt_1q/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📜 Certificate</a>
-            <a href="https://drive.google.com/file/d/1-_pMTqYSvMSOkUH2Bm7ahfK0O_mHXAhv/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📄 Paper</a>
-            
-          </div>
+        <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+         Oct 2023 – Dec 2023
+        </span>
+       </div>
+       <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://drive.google.com/file/d/19e5wDL0rZjZ33wj2HfY-z-VsN8O_1Qev/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📝 Methodology Draft
+        </a>
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://github.com/Zidan-talukder/BCI-Code" rel="noopener noreferrer" target="_blank">
+         &lt;/&gt; Code
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow" id="projects">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="sEMG Prosthetic Hand" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="prosthetic_demo.gif"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div class="flex flex-col gap-1">
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          Undergraduate Research | sEMG-Based Prosthetic Hand Control
+         </h3>
+         <div class="text-sm font-medium text-gray-600 mt-1">
+          Department of EEE, United International University
+         </div>
         </div>
-      </div>
-
-      <p class="text-sm text-gray-400 mt-4">
-        <strong class="text-gray-600">Undergraduate Projects:</strong>
-        <a href="https://drive.google.com/file/d/1D_IOPqm68PkJXHAhYom1QU3zNrJrdB5V/view?usp=sharing" target="_blank" class="text-accent hover:underline ml-1">[Link]</a>
-      </p>
-    </section>
-
-    <div class="border-t border-gray-100"></div>
-
-    <!-- EXPERIENCE & LEADERSHIP (Combined Section) -->
-    <section id="experience" class="pt-16 pb-10">
-      <div class="section-line pt-5 mb-10">
-        <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">Experience & Leadership</h2>
-      </div>
-
-      <!-- Research & Applied Robotics Experience -->
-      <div class="mb-12">
-        <h3 class="text-xl font-bold text-gray-900 mb-6 border-b border-gray-100 pb-2">Research & Applied Robotics Experience</h3>
-        
-        <div class="space-y-5">
-          <!-- RA Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-
-            <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
-                <img src="cooking_pcb.jpg" alt="Solar-Grid PCB Design" class="w-full h-full object-contain rounded-lg">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div>
-                  <h4 class="text-lg font-bold text-gray-900 leading-tight">
-                    Research Assistant <span class="text-gray-400 font-normal ml-1">| Solar-Grid Cooking System</span>
-                  </h4>
-                  <p class="text-sm font-medium text-gray-600 mt-1">United International University & Tearfund</p>
-                </div>
-                <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">Oct '24 – Aug '25</span>
-              </div>
-              <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/1roeL_V-Q1eG4QfAHl5bZfgGP9Uteaobo/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📜 Certificate</a>
-                  <a href="Hybrid_Solar_Grid_Technical_Report.pdf" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📄 Technical Report</a>
-                  <a href="https://drive.google.com/file/d/135jboxuW9K8TOysFCTkEOppDZABA6ubR/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📷 Field Video</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- CanSat Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-            <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
-              <img src="CanSat.png" alt="CanSat ASTRO" class="w-full h-full object-contain rounded-lg" onerror="this.src='https://via.placeholder.com/400x300.png?text=CanSat'">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div class="flex flex-col gap-1">
-                  <h3 class="text-lg font-bold text-gray-900 leading-tight">
-                    Team Lead <span class="text-gray-400 font-normal ml-1">| UIU CanSat: ASTRO</span>
-                  </h3>
-                  <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-gray-600 mt-1">
-                    <span>CanSat Competition 2024</span>
-                    <span class="text-gray-300">|</span>
-                    <span class="flex items-center gap-1">📍 Virginia, USA</span>
-                    <span class="text-gray-300">|</span>
-                    <a href="https://www.cansatcompetition.com" target="_blank" class="text-accent hover:underline font-normal">Official site ↗</a>
-                  </div>
-                  <p class="text-xs text-gray-400 mt-0.5">Organizers: American Astronautical Society · U.S. Naval Research Laboratory · NASA</p>
-                </div>
-                <div class="flex flex-col sm:items-end gap-2 mt-2 sm:mt-0 flex-shrink-0">
-                  <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">Jan '24 – July '24</span>
-                  <span class="bg-blue-50 text-blue-700 text-[11px] font-semibold px-2 py-0.5 rounded border border-blue-100 whitespace-nowrap">🏆 11th Global · 3rd Asia</span>
-                </div>
-              </div>
-              <div class="flex flex-wrap items-center gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/1qGeEPcp_je3fEUX_9NFsWsYrp-nmku_b/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📜 Certificate</a>
-                  <a href="https://drive.google.com/file/d/1HnG5jgWYUhh4HpYVgY6JR15Mb5ncUfQd/view?usp=drive_link" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📄 Design Report</a>
-                  <a href="https://drive.google.com/drive/folders/17naLtsUC0FO2T3aCFMn-x4oFSPoLma1P?usp=sharing" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">🎥 Flight Video</a>
-                  <a href="CanSat_Algorithm_Latex.pdf" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">&lt;/&gt; Algorithm</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Research Intern Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-            <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
-                <img src="EEG_GM.png" alt="BCI Signal Processing Pipeline" class="w-full h-full object-contain rounded-lg">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div>
-                  <h4 class="text-lg font-bold text-gray-900 leading-tight">
-                    Research Intern <span class="text-gray-400 font-normal ml-1">| EEG Signal Processing & BCI</span>
-                  </h4>
-                  <p class="text-sm font-medium text-gray-600 mt-1">UIU Institute for Advanced Research (IAR)</p>
-                </div>
-                <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">Oct '23 – Dec '23</span>
-              </div>
-              <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/19e5wDL0rZjZ33wj2HfY-z-VsN8O_1Qev/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📝 Methodology Draft</a>
-                  <a href="https://github.com/Zidan-talukder/BCI-Code" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">&lt;/&gt; Code</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Mars Rover Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-            <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
-              <img src="Rover43.jpeg" alt="Mars Rover" class="w-full h-full object-contain rounded-lg" onerror="this.src='https://via.placeholder.com/400x300.png?text=Mars+Rover'">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div class="flex flex-col gap-1">
-                  <h3 class="text-lg font-bold text-gray-900 leading-tight">
-                    Science Team Lead <span class="text-gray-400 font-normal ml-1">| UIU Mars Rover: MAVEN</span>
-                  </h3>
-                  <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-gray-600 mt-1">
-                    <span>University Rover Challenge 2022</span>
-                    <span class="text-gray-300">|</span>
-                    <span class="flex items-center gap-1">📍 Utah, USA</span>
-                    <span class="text-gray-300">|</span>
-                    <a href="https://urc.marssociety.org" target="_blank" class="text-accent hover:underline font-normal">Official site ↗</a>
-                  </div>
-                  <p class="text-xs text-gray-400 mt-0.5">Organizers: The Mars Society</p>
-                </div>
-                <div class="flex flex-col sm:items-end gap-2 mt-2 sm:mt-0 flex-shrink-0">
-                  <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">May '21 – Aug '22</span>
-                  <span class="bg-blue-50 text-blue-700 text-[11px] font-semibold px-2 py-0.5 rounded border border-blue-100 whitespace-nowrap">🏆 13th Global · 1st Asia</span>
-                </div>
-              </div>
-              <div class="flex flex-wrap items-center gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/1KLajBepGjOtC7c2Dzbj5wLNFtfHZz5-g/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📜 Certificate</a>
-                  <a href="https://drive.google.com/file/d/1xL_s8ooRO4aPbxXObL62g1MJ6YsRnvd-/view?usp=drive_link" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">📄 Science Plan Report</a>
-                  <a href="https://youtu.be/elEY-_VirTA?si=vbrBcmQ8KXhQigED&t=215" target="_blank" class="inline-flex items-center gap-1.5 text-accent hover:underline">🎥 Field Video</a>
-              </div>
-            </div>
-          </div>
+        <div class="flex flex-col sm:items-end gap-2 flex-shrink-0">
+         <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+          Oct 2022 – Sep 2023
+         </span>
+         <span class="self-start flex-shrink-0 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-blue-100 whitespace-nowrap">
+          🎖️ Best Capstone Award
+         </span>
         </div>
+       </div>
+       <div class="flex flex-wrap items-center gap-4 mt-auto pt-4 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/132cstOZ9nX1ZSxNKcEOl8y5JiLyCt_1q/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📜 Certificate
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/1-_pMTqYSvMSOkUH2Bm7ahfK0O_mHXAhv/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📄 Conference Paper
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="sEMG_Supplementary_Technical_Report.pdf" rel="noopener noreferrer" target="_blank">
+         📄 Supplementary Technical Report
+        </a>
+        <!-- Upload the final revised supplementary report as sEMG_Supplementary_Technical_Report.pdf in the site root before publishing. -->
+       </div>
       </div>
-
-      <!-- Academic & Industry Experience -->
+     </div>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="leadership">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Engineering &amp; Technical Leadership
+     </h2>
+    </div>
+    <div class="space-y-5">
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="CanSat ASTRO" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="CanSat.png"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div class="flex flex-col gap-1">
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          CanSat ASTRO — Team Lead
+         </h3>
+         <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-gray-600 mt-1">
+          <span>
+           CanSat Competition 2024
+          </span>
+          <span class="text-gray-300">
+           |
+          </span>
+          <span class="flex items-center gap-1">
+           📍 Virginia, USA
+          </span>
+          <span class="text-gray-300">
+           |
+          </span>
+          <a class="text-accent hover:underline font-normal" href="https://www.cansatcompetition.com" rel="noopener noreferrer" target="_blank">
+           Official site ↗
+          </a>
+         </div>
+         <p class="text-xs text-gray-400 mt-0.5">
+          Organizers &amp; sponsors: American Astronautical Society · U.S. Naval Research Laboratory · NASA
+         </p>
+        </div>
+        <div class="flex flex-col sm:items-end gap-2 mt-2 sm:mt-0 flex-shrink-0">
+         <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+          Jan 2024 – Jul 2024
+         </span>
+         <span class="bg-blue-50 text-blue-700 text-[11px] font-semibold px-2 py-0.5 rounded border border-blue-100 whitespace-nowrap">
+          🏆 11th Global · 3rd Asia
+         </span>
+        </div>
+       </div>
+       <div class="flex flex-wrap items-center gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/1qGeEPcp_je3fEUX_9NFsWsYrp-nmku_b/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📜 Certificate
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/1HnG5jgWYUhh4HpYVgY6JR15Mb5ncUfQd/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+         📄 Design Report
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/drive/folders/17naLtsUC0FO2T3aCFMn-x4oFSPoLma1P?usp=sharing" rel="noopener noreferrer" target="_blank">
+         🎥 Flight Video
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="CanSat_Algorithm_Latex.pdf" rel="noopener noreferrer" target="_blank">
+         &lt;/&gt; Algorithm
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="Mars Rover" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="Rover43.jpeg"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div class="flex flex-col gap-1">
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          Mars Rover MAVEN — Science Team Lead
+         </h3>
+         <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-gray-600 mt-1">
+          <span>
+           University Rover Challenge 2022
+          </span>
+          <span class="text-gray-300">
+           |
+          </span>
+          <span class="flex items-center gap-1">
+           📍 Utah, USA
+          </span>
+          <span class="text-gray-300">
+           |
+          </span>
+          <a class="text-accent hover:underline font-normal" href="https://urc.marssociety.org" rel="noopener noreferrer" target="_blank">
+           Official site ↗
+          </a>
+         </div>
+         <p class="text-xs text-gray-400 mt-0.5">
+          Organizers: The Mars Society
+         </p>
+        </div>
+        <div class="flex flex-col sm:items-end gap-2 mt-2 sm:mt-0 flex-shrink-0">
+         <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+          May 2021 – Aug 2022
+         </span>
+         <span class="bg-blue-50 text-blue-700 text-[11px] font-semibold px-2 py-0.5 rounded border border-blue-100 whitespace-nowrap">
+          🏆 13th Global · 1st Asia
+         </span>
+        </div>
+       </div>
+       <div class="flex flex-wrap items-center gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/1KLajBepGjOtC7c2Dzbj5wLNFtfHZz5-g/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📜 Certificate
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://drive.google.com/file/d/1xL_s8ooRO4aPbxXObL62g1MJ6YsRnvd-/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+         📄 Science Plan Report
+        </a>
+        <a class="inline-flex items-center gap-1.5 text-accent hover:underline" href="https://youtu.be/elEY-_VirTA?si=vbrBcmQ8KXhQigED&amp;t=215" rel="noopener noreferrer" target="_blank">
+         🎥 Field Video
+        </a>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-gray-100 bg-gray-50/50 px-4 py-3">
+     <h3 class="text-sm font-medium text-gray-700">Other Undergraduate Engineering Projects</h3>
+     <a class="inline-flex items-center gap-1.5 text-sm text-accent hover:underline" href="https://drive.google.com/file/d/1D_IOPqm68PkJXHAhYom1QU3zNrJrdB5V/view?usp=sharing" rel="noopener noreferrer" target="_blank">📄 Project Documents ↗</a>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="experience">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Professional Experience
+     </h2>
+    </div>
+    <div class="space-y-5">
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
+       <img alt="CNN Deep Learning Architecture" class="w-full h-full object-contain rounded-lg" loading="lazy" onerror="this.onerror=null; this.style.display='none'; this.parentElement.classList.add('asset-unavailable');" src="cnn_architecture.jpg"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div>
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          AI, Machine Learning &amp; Deep Learning Intern
+         </h3>
+         <p class="text-sm font-medium text-gray-600 mt-1">
+          Pantech Prolabs India Pvt. Ltd. (Remote)
+         </p>
+        </div>
+        <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+         Mar 2025 – Jun 2025
+        </span>
+       </div>
+       <div class="mt-2 bg-gray-50/50 p-3.5 rounded-xl border border-gray-100">
+        <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-3">
+         Selected Projects
+        </p>
+        <ul class="space-y-2.5">
+         <li class="flex items-center gap-2">
+          <span class="text-accent text-[10px]">
+           ▶
+          </span>
+          <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
+           <span class="text-[13px] font-semibold text-gray-800">
+            Medical Data Classification
+           </span>
+           <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">
+            Healthcare ML
+           </span>
+           <a class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm" href="https://github.com/Zidan-talukder/Clinical-Diagnostic-Intelligence-Suite" rel="noopener noreferrer" target="_blank">
+            <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 24 24">
+             <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd">
+             </path>
+            </svg>
+            Code
+           </a>
+          </div>
+         </li>
+         <li class="flex items-center gap-2">
+          <span class="text-accent text-[10px]">
+           ▶
+          </span>
+          <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
+           <span class="text-[13px] font-semibold text-gray-800">
+            Real-Time Edge Vision System
+           </span>
+           <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">
+            Computer Vision
+           </span>
+           <a class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm" href="https://github.com/Zidan-talukder/Real-Time-Edge-Vision-System" rel="noopener noreferrer" target="_blank">
+            <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 24 24">
+             <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd">
+             </path>
+            </svg>
+            Code
+           </a>
+          </div>
+         </li>
+         <li class="flex items-center gap-2">
+          <span class="text-accent text-[10px]">
+           ▶
+          </span>
+          <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
+           <span class="text-[13px] font-semibold text-gray-800">
+            Identity Verification &amp; Explainable AI
+           </span>
+           <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">
+            Explainable AI
+           </span>
+           <a class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm" href="https://github.com/Zidan-talukder/identity-verification-gateway" rel="noopener noreferrer" target="_blank">
+            <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 24 24">
+             <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd">
+             </path>
+            </svg>
+            Code
+           </a>
+          </div>
+         </li>
+         <li class="flex items-center gap-2">
+          <span class="text-accent text-[10px]">
+           ▶
+          </span>
+          <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
+           <span class="text-[13px] font-semibold text-gray-800">
+            Edge AI Security System
+           </span>
+           <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">
+            Edge AI
+           </span>
+           <a class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm" href="https://github.com/Zidan-talukder/Edge-Optimized-IoT-Security-Node" rel="noopener noreferrer" target="_blank">
+            <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 24 24">
+             <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd">
+             </path>
+            </svg>
+            Code
+           </a>
+          </div>
+         </li>
+        </ul>
+       </div>
+       <div class="flex flex-wrap gap-4 mt-1 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://drive.google.com/file/d/19twF9pUx27Jp3RZK21RCwvPMswPXGkfU/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+         📜 Certificates
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
+      <div class="sm:w-48 flex-shrink-0 bg-gray-100" style="min-height: 140px;">
+       <img alt="UIU Campus" class="w-full h-full object-cover" loading="lazy" src="https://www.uiu.ac.bd/wp-content/themes/uiu-main/img/menu-background.jpg"/>
+      </div>
+      <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
+       <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+        <div>
+         <h3 class="text-lg font-bold text-gray-900 leading-tight">
+          Undergraduate Assistant (UGA)
+         </h3>
+         <p class="text-sm font-medium text-gray-600 mt-1">
+          Department of EEE, UIU
+         </p>
+        </div>
+        <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">
+         Jan 2020 – Jun 2020
+        </span>
+       </div>
+       <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
+        <a class="inline-flex items-center gap-1 text-accent hover:underline" href="https://drive.google.com/file/d/19Cn31OWv1CI8o7gUCci00V-1pUYDOe0x/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+         📜 Appointment Letter
+        </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="pubs">
+    <div class="section-line pt-5 mb-10">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Publications
+     </h2>
+    </div>
+    <div class="rounded-2xl border border-blue-50 bg-blue-50/40 p-5 md:p-6">
+     <p class="text-xs font-semibold text-blue-600 uppercase tracking-wider mb-2">
+      Conference Paper · Published
+     </p>
+     <p class="text-sm text-gray-700 leading-relaxed">
+      Rafiq A.,
+      <strong>
+       Talukder Z.
+      </strong>
+      , Hamim A., Firdous J., Ahmed K.I.U.
+      <em>
+       "sEMG Signal-based Prosthetic Hand Control using Embedded Machine Learning with Deep Neural
+              Network."
+      </em>
+      6th ICEEICT, 2024.
+      <a class="doi-chip" href="https://doi.org/10.1109/ICEEICT62016.2024.10534475" rel="noopener noreferrer" target="_blank">
+       DOI ↗
+      </a>
+      <a class="doi-chip" href="https://drive.google.com/file/d/1-_pMTqYSvMSOkUH2Bm7ahfK0O_mHXAhv/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+       PDF
+      </a>
+     </p>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="achievements">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Honors &amp; Awards
+     </h2>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-3">
+     <article class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🎓
+      </span>
       <div>
-        <h3 class="text-xl font-bold text-gray-900 mb-6 border-b border-gray-100 pb-2">Academic & Industry Experience</h3>
-        
-        <div class="space-y-5">
-          <!-- AI Intern Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-            <div class="sm:w-48 flex-shrink-0 bg-gray-50 flex items-center justify-center p-3" style="min-height: 140px;">
-              <img src="cnn_architecture.jpg" alt="CNN Deep Learning Architecture" class="w-full h-full object-contain rounded-lg" onerror="this.src='https://via.placeholder.com/400x300.png?text=CNN'">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div>
-                  <h4 class="text-lg font-bold text-gray-900 leading-tight"> Applied AI, ML, & DL Intern </h4>
-                  <p class="text-sm font-medium text-gray-600 mt-1">Pantech Prolabs India Pvt Ltd. <span class="text-gray-400 font-normal">(remote)</span></p>
-                </div>
-                <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">Mar '25 – June '25</span>
-              </div>
-
-              <div class="mt-2 bg-gray-50/50 p-3.5 rounded-xl border border-gray-100">
-                <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-3">Selected Implementations</p>
-                <ul class="space-y-2.5">
-                  <li class="flex items-center gap-2">
-                    <span class="text-accent text-[10px]">▶</span>
-                    <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span class="font-mono text-[13px] font-bold text-gray-800">Edge-Optimized Security Node</span>
-                      <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">IoT Vision</span>
-                      <a href="https://github.com/Zidan-talukder/Edge-Optimized-IoT-Security-Node" target="_blank" class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm">
-                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
-                        Code
-                      </a>
-                    </div>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="text-accent text-[10px]">▶</span>
-                    <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span class="font-mono text-[13px] font-bold text-gray-800">Real-Time Edge Vision System</span>
-                      <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">Computer Vision</span>
-                      <a href="https://github.com/Zidan-talukder/Real-Time-Edge-Vision-System" target="_blank" class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm">
-                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
-                        Code
-                      </a>
-                    </div>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="text-accent text-[10px]">▶</span>
-                    <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span class="font-mono text-[13px] font-bold text-gray-800">XAI Verification Gateway</span>
-                      <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">Deep Learning</span>
-                      <a href="https://github.com/Zidan-talukder/identity-verification-gateway" target="_blank" class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm">
-                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
-                        Code
-                      </a>
-                    </div>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="text-accent text-[10px]">▶</span>
-                    <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span class="font-mono text-[13px] font-bold text-gray-800">Clinical Diagnostic Intelligence Suite</span>
-                      <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">Bio-telemetry</span>
-                      <a href="https://github.com/Zidan-talukder/Clinical-Diagnostic-Intelligence-Suite" target="_blank" class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm">
-                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
-                        Code
-                      </a>
-                    </div>
-                  </li>
-                  <li class="flex items-center gap-2">
-                    <span class="text-accent text-[10px]">▶</span>
-                    <div class="flex-1 flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                      <span class="font-mono text-[13px] font-bold text-gray-800">Automated Asset Valuation Engine</span>
-                      <span class="text-[10px] font-medium bg-gray-200/60 text-gray-600 px-1.5 py-0.5 rounded">Machine Learning</span>
-                      <a href="https://github.com/Zidan-talukder/Automated-Asset-Valuation-Engine" target="_blank" class="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-accent hover:bg-blue-50 transition-colors bg-white border border-gray-200 px-2 py-0.5 rounded-full shadow-sm">
-                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" /></svg>
-                        Code
-                      </a>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-
-              <div class="flex flex-wrap gap-4 mt-1 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/19twF9pUx27Jp3RZK21RCwvPMswPXGkfU/view?usp=sharing" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📜 Certificates</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- UGA Card -->
-          <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-md transition-shadow">
-            <div class="sm:w-48 flex-shrink-0 bg-gray-100" style="min-height: 140px;">
-              <img src="https://www.uiu.ac.bd/wp-content/themes/uiu-main/img/menu-background.jpg" alt="UIU Campus" class="w-full h-full object-cover">
-            </div>
-            <div class="flex flex-col flex-1 p-5 gap-3 justify-center">
-              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                <div>
-                  <h4 class="text-lg font-bold text-gray-900 leading-tight">Undergraduate Assistant (UGA)</h4>
-                  <p class="text-sm font-medium text-gray-600 mt-1">Department of EEE, UIU</p>
-                </div>
-                <span class="text-xs text-gray-500 font-medium whitespace-nowrap bg-gray-50 px-3 py-1 rounded-full border border-gray-200">Jan '20 – June '20</span>
-              </div>
-              <div class="flex flex-wrap gap-4 mt-2 pt-3 border-t border-gray-50 text-sm">
-                  <a href="https://drive.google.com/file/d/19Cn31OWv1CI8o7gUCci00V-1pUYDOe0x/view?usp=drive_link" target="_blank" class="inline-flex items-center gap-1 text-accent hover:underline">📜 Appointment Letter</a>
-              </div>
-            </div>
-          </div>
-        </div>
+       <h3 class="text-sm font-semibold text-gray-900">
+        ITI HealthTech Fellowship 2026–2027
+       </h3>
+       <p class="text-xs text-gray-500 mt-1">
+        Telecom Physique Strasbourg · University of Strasbourg, France
+       </p>
+       <p class="text-xs text-gray-500 mt-1">
+        One of seven selected fellows
+       </p>
+       <!-- HEALTHTECH FELLOWSHIP DOCUMENTS: Replace the href below with your public Google Drive file or folder link. Alternatively, upload a PDF named HealthTech_Fellowship_Documents.pdf to the website root. -->
+       <a class="text-xs text-accent hover:underline inline-block mt-1" href="HealthTech_Fellowship_Documents.pdf" rel="noopener noreferrer" target="_blank">
+        [Fellowship Documents]
+       </a>
       </div>
-    </section>
-
-    <div class="border-t border-gray-100"></div>
-
-    <!-- PUBLICATIONS -->
-    <section id="pubs" class="pt-16 pb-10">
-      <div class="section-line pt-5 mb-10">
-        <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">Publications</h2>
+     </article>
+     <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🏆
+      </span>
+      <div>
+       <p class="text-sm font-medium text-gray-900">
+        CanSat Competition 2024
+       </p>
+       <p class="text-xs text-gray-500 mt-0.5">
+        11th globally · 3rd in Asia
+       </p>
+       <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1fXzgR9JPlAYgO9_C4j5iQg0FK9-Hlx8H/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+        [Ranking]
+       </a>
       </div>
-      <!--
-      <div class="space-y-5">
-        <div class="rounded-2xl space-y-4 border border-gray-100 bg-gray-50/50 p-5 md:p-6">
-    <div class="space-y-2">          <p class="text-xs font-semibold text-amber-600 uppercase tracking-wider mb-2">Manuscript · Ready for
-            Submission</p>
-          <p class="text-sm text-gray-700 leading-relaxed">
-            Zaman A., Masud A., Hossain A., <strong>Talukder Z.</strong>, Airin A., Khan Y., et al.
-            <em>"Development of a Mars Rover Prototype: Autonomous Navigation and Life Exploration."</em>
-            Targeting: IEEE Systems Journals / IEEE Access.
-            <a class="doi-chip" href="https://drive.google.com/file/d/1Aszh8LkrfHWDk5LFfSOCxECf3GFt2lv8/view?usp=drive_link" target="_blank">Draft on request</a>
-          </p></div>
-          <div class="space-y-2">
-            <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Manuscript · In Preparation</p>
-            <p class="text-sm text-gray-700 leading-relaxed">
-              <strong>Talukder Z.</strong>, Masud A., et al.
-              <em>"Robust, Low-Cost Autonomous Control: An Algorithm for Deployment-Critical CanSats Under Sensor Noise
-                and Partial Faults."</em>
-              Targeting: IEEE Aerospace Conference.
-          </p>
-          </div>
-        </div>
-      -->
-        <div class="rounded-2xl border border-blue-50 bg-blue-50/40 p-5 md:p-6">
-          <p class="text-xs font-semibold text-blue-600 uppercase tracking-wider mb-2">Conference Paper · Published</p>
-          <p class="text-sm text-gray-700 leading-relaxed">
-            Rafiq A., <strong>Talukder Z.</strong>, Hamim A., Firdous J., Ahmed K.I.U.
-            <em>"sEMG Signal-based Prosthetic Hand Control using Embedded Machine Learning with Deep Neural
-              Network."</em>
-            6th ICEEICT, 2024.
-            <a class="doi-chip" href="https://doi.org/10.1109/ICEEICT62016.2024.10534475" target="_blank">DOI ↗</a>
-            <a class="doi-chip" href="https://drive.google.com/file/d/1-_pMTqYSvMSOkUH2Bm7ahfK0O_mHXAhv/view?usp=drive_link" target="_blank">PDF</a>
-          </p>
-        </div>
+     </div>
+     <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🥉
+      </span>
+      <div>
+       <p class="text-sm font-medium text-gray-900">
+        Innovation Contest for Smart Bangladesh — ICEEICT 2024
+       </p>
+       <p class="text-xs text-gray-500 mt-0.5">
+        2nd Runner-Up among 101 projects
+       </p>
+       <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1OmzZD9qCkk77-WdTQ3iiusyZU6fWcmJ3/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+        [Ranking]
+       </a>
       </div>
-    </section>
-
-    <div class="border-t border-gray-100"></div>
-
-    <!-- ACHIEVEMENTS -->
-    <section id="achievements" class="pt-16 pb-10">
-      <div class="section-line pt-5 mb-10">
-        <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">Achievements</h2>
+     </div>
+     <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🎖️
+      </span>
+      <div>
+       <p class="text-sm font-medium text-gray-900">
+        Best Capstone Project Award
+       </p>
+       <p class="text-xs text-gray-500 mt-0.5">
+        Spring 2023 · Dept. of EEE, UIU
+       </p>
+       <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1xbKkSK0j6fbpQ6YUmdHYHaiaQQyul274/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+        [Official Email]
+       </a>
       </div>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h3 class="text-base font-semibold text-gray-700 mb-4">Honors & Awards</h3>
-          <div class="space-y-3">
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-lg mt-0.5">🏆</span>
-              <div>
-                <p class="text-sm font-medium text-gray-900">CanSat Competition 2024</p>
-                <p class="text-xs text-gray-500 mt-0.5">11th globally · 3rd Asia · Top 41 finalists out of 80 teams</p>
-                <a href="https://drive.google.com/file/d/1fXzgR9JPlAYgO9_C4j5iQg0FK9-Hlx8H/view?usp=sharing" class="text-xs text-accent hover:underline" target="_blank">[Ranking]</a>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-lg mt-0.5">🏆</span>
-              <div>
-                <p class="text-sm font-medium text-gray-900">University Rover Challenge 2022</p>
-                <p class="text-xs text-gray-500 mt-0.5">13th globally · 1st Asia · Top 36 finalists out of 99 teams</p>
-                <a href="https://drive.google.com/file/d/1XqLeasZvfZTbPTkCUzYXG1cXVx4zUR_n/view?usp=sharing" class="text-xs text-accent hover:underline" target="_blank">[Ranking]</a>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-lg mt-0.5">🎖️</span>
-              <div>
-                <p class="text-sm font-medium text-gray-900">Best Capstone Project Award</p>
-                <p class="text-xs text-gray-500 mt-0.5">Spring 2023 · Dept. of EEE, UIU</p>
-                <a href="https://drive.google.com/file/d/1xbKkSK0j6fbpQ6YUmdHYHaiaQQyul274/view?usp=sharing" class="text-xs text-accent hover:underline" target="_blank">[Official Email]</a>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-lg mt-0.5">🥉</span>
-              <div>
-                <p class="text-sm font-medium text-gray-900">Innovation Contest — ICEEICT 2024</p>
-                <p class="text-xs text-gray-500 mt-0.5">2nd Runner-Up among 101 projects</p>
-                <a href="https://drive.google.com/file/d/1OmzZD9qCkk77-WdTQ3iiusyZU6fWcmJ3/view?usp=sharing" class="text-xs text-accent hover:underline" target="_blank">[Ranking]</a>
-              </div>
-            </div>
-            <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-lg mt-0.5">🎓</span>
-              <div>
-                <p class="text-sm font-medium text-gray-900">Merit-based Scholarships</p>
-                <p class="text-xs text-gray-500 mt-0.5">United International University</p>
-                <a href="https://drive.google.com/file/d/1BmE3I8ev1Rs3ApodOp88TzBQTxLy3o45/view?usp=sharing" target="_blank" class="text-xs text-accent hover:underline">[Certificate]</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-base font-semibold text-gray-700 mb-4">
-            Grants
-            <a href="https://drive.google.com/file/d/13idi3dTpLefFJ-bzhNjreIE6p8rEDAp-/view?usp=drive_link" target="_blank" class="text-xs text-accent font-normal ml-1 hover:underline">[UIU Letter]</a>
-          </h3>
-          <div class="space-y-3">
-            <p class="text-xs uppercase tracking-widest text-gray-400 font-medium">Travel Grants</p>
-            <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-sm text-gray-700">CanSat 2024 — Virginia, USA</span>
-              <span class="text-sm font-semibold text-gray-900">$5,000</span>
-            </div>
-            <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-sm text-gray-700">URC 2022 — Utah, USA</span>
-              <span class="text-sm font-semibold text-gray-900">$5,000</span>
-            </div>
-            <p class="text-xs uppercase tracking-widest text-gray-400 font-medium pt-2">Project Grants</p>
-            <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-sm text-gray-700">UIU CanSat (ASTRO)</span>
-              <span class="text-sm font-semibold text-gray-900">$8,000</span>
-            </div>
-            <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-sm text-gray-700">Prosthetic Hand</span>
-              <span class="text-sm font-semibold text-gray-900">$2,000</span>
-            </div>
-            <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
-              <span class="text-sm text-gray-700">UIU Mars Rover (MAVEN)</span>
-              <span class="text-sm font-semibold text-gray-900">$20,000</span>
-            </div>
-          </div>
-        </div>
+     </div>
+     <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🏆
+      </span>
+      <div>
+       <p class="text-sm font-medium text-gray-900">
+        University Rover Challenge 2022
+       </p>
+       <p class="text-xs text-gray-500 mt-0.5">
+        13th globally · 1st in Asia
+       </p>
+       <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1XqLeasZvfZTbPTkCUzYXG1cXVx4zUR_n/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+        [Ranking]
+       </a>
       </div>
-    </section>
-
-    <div class="border-t border-gray-100"></div>
-
-    <!-- TECHNICAL BACKGROUND -->
-    <section id="personal" class="pt-16 pb-10">
-      <div class="section-line pt-5 mb-10">
-        <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">Technical Background</h2>
+     </div>
+     <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+      <span class="text-lg mt-0.5">
+       🎓
+      </span>
+      <div>
+       <p class="text-sm font-medium text-gray-900">
+        Academic Merit Scholarship (2018–2023)
+       </p>
+       <p class="text-xs text-gray-500 mt-0.5">
+        United International University · Five academic trimesters
+       </p>
+       <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1BmE3I8ev1Rs3ApodOp88TzBQTxLy3o45/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+        [Certificate]
+       </a>
       </div>
-
-      <div class="mb-8">
-        <h3 class="text-base font-semibold text-gray-700 mb-3">Skills</h3>
-        <div class="flex flex-wrap gap-2">
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Python</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">C /
-            C++</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Embedded
-            C</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">MATLAB</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">OpenCV</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">TensorFlow</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">PyTorch</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Control
-            Algorithm</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Sensor
-            Fusion</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Signal
-            Processing</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Power
-            Electronics</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">PCB
-            Design</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">SolidWorks</span>
-          <span class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">3D
-            Printing</span>
-          <span
-            class="pill text-sm bg-gray-50 border border-gray-200 rounded-lg px-3 py-1.5 text-gray-700">Jetson</span>
-        </div>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h3 class="text-base font-semibold text-gray-700 mb-3">Academic Courses <span
-              class="text-xs font-normal text-gray-400">(Robotics / AI Related)</span></h3>
-          <div class="flex flex-wrap gap-2">
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Calculus 1 &
-              2</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Linear Algebra
-              & Differential Equations</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Fourier &
-              Laplace Transform</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Vector
-              Analysis</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Probability &
-              Statistics</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Structured
-              Programming (C)</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Microprocessor
-              & Interfacing</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">MATLAB
-              Simulation Lab</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Control
-              Systems</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Digital Signal
-              Processing</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Computer
-              Network</span>
-            <span class="text-xs bg-blue-50 text-blue-700 border border-blue-100 rounded-md px-2.5 py-1">Biomedical
-              Engineering</span>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-base font-semibold text-gray-700 mb-3">Online Learning & Training</h3>
-          <ul class="space-y-2">
-            <li class="flex gap-2 text-sm text-gray-600">
-              <span class="text-gray-300 mt-1">→</span>
-              <span>IEEE Robotics and Automation University (RAS-U) <a href="https://www.ieee-ras.org/ras-university/" target="_blank" class="text-accent hover:underline text-xs">[Link]</a></span>
-            </li>
-            <li class="flex gap-2 text-sm text-gray-600">
-              <span class="text-gray-300 mt-1">→</span>
-              <span>QUT Robot Academy: Self-Paced Robotics Education <a href="https://robotacademy.net.au/" target="_blank" class="text-accent hover:underline text-xs">[Link]</a></span>
-            </li>
-            <li class="flex gap-2 text-sm text-gray-600">
-              <span class="text-gray-300 mt-1">→</span>
-              <span>MathWorks MATLAB Onramp:
-                <a href="https://drive.google.com/file/d/1WXXxRKbijWzgZMX38nqoNUnLN5wVjnOe/view?usp=drive_link" target="_blank" class="text-accent hover:underline">ML</a>,
-                <a href="https://drive.google.com/file/d/1AK0790K4ZengolxPQGmBkFqZbTgijweV/view?usp=drive_link" target="_blank" class="text-accent hover:underline">DL</a>,
-                <a href="https://drive.google.com/file/d/1VRA6Lm2u8hLJ4zk7Mq4dNQI7pKisUWW_/view?usp=drive_link" target="_blank" class="text-accent hover:underline">RL</a>
-              </span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- GALLERY (Hidden for preview brevity) -->
-    <div style="display:none">
-      <div class="border-t border-gray-100"></div>
-      <section id="gallery" class="pt-16 pb-10">
-      </section>
+     </div>
     </div>
-
-    <!-- UPDATES -->
-    <div class="border-t border-gray-100 mt-4"></div>
-    <div class="py-8 space-y-3">
-      <div class="flex items-start gap-3 text-sm text-gray-500 bg-gray-50 rounded-xl px-5 py-3 border border-gray-100">
-        <span class="text-gray-400 text-xs mt-0.5 font-mono whitespace-nowrap">Sep 25, 2025</span>
-        <p>Participated as a judge at the World Robot Olympiad Bangladesh 2025 National round.
-          <a href="https://drive.google.com/file/d/1esNDEEDmLYY73JX3Arg6nA0FXLVAUk3h/view?usp=drive_link"
-            target="_blank" class="text-accent hover:underline ml-1">[Crest]</a>
-        </p>
-      </div>
-      <div class="flex items-start gap-3 text-sm text-gray-500 bg-gray-50 rounded-xl px-5 py-3 border border-gray-100">
-        <span class="text-gray-400 text-xs mt-0.5 font-mono whitespace-nowrap">Aug 28, 2025</span>
-        <p>Participated as a judge at the World Robot Olympiad Bangladesh 2025 Regional round.
-          <a href="https://drive.google.com/file/d/1vnkrRVFwBQf3I4N_3w1pS8jBu77HJ181/view?usp=drive_link"
-            target="_blank" class="text-accent hover:underline ml-1">[Crest]</a>
-        </p>
-      </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="funding">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Funding &amp; Grants
+     </h2>
     </div>
-
+    <a class="text-sm text-accent hover:underline" href="https://drive.google.com/file/d/13idi3dTpLefFJ-bzhNjreIE6p8rEDAp-/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+     📄 UIU Funding Letter
+    </a>
+    <div class="grid md:grid-cols-2 gap-5 mt-4">
+     <div class="rounded-2xl border border-gray-100 p-4 md:p-5">
+      <div class="flex flex-wrap justify-between gap-2 mb-4">
+       <h3 class="text-sm font-semibold text-gray-800">
+        Institutional &amp; Industry Funding
+       </h3>
+       <span class="text-sm font-semibold text-accent">
+        USD 30,000
+       </span>
+      </div>
+      <div class="space-y-2">
+       <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
+        <span class="text-sm text-gray-700">
+         UIU CanSat (ASTRO)
+        </span>
+        <span class="text-sm font-semibold text-gray-900">
+         $8,000
+        </span>
+       </div>
+       <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
+        <span class="text-sm text-gray-700">
+         Prosthetic Hand
+        </span>
+        <span class="text-sm font-semibold text-gray-900">
+         $2,000
+        </span>
+       </div>
+       <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
+        <span class="text-sm text-gray-700">
+         UIU Mars Rover (MAVEN)
+        </span>
+        <span class="text-sm font-semibold text-gray-900">
+         $20,000
+        </span>
+       </div>
+      </div>
+     </div>
+     <div class="rounded-2xl border border-gray-100 p-4 md:p-5">
+      <div class="flex flex-wrap justify-between gap-2 mb-4">
+       <h3 class="text-sm font-semibold text-gray-800">
+        International Travel Grants
+       </h3>
+       <span class="text-sm font-semibold text-accent">
+        USD 10,000
+       </span>
+      </div>
+      <div class="space-y-2">
+       <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
+        <span class="text-sm text-gray-700">
+         CanSat 2024 — Virginia, USA
+        </span>
+        <span class="text-sm font-semibold text-gray-900">
+         $5,000
+        </span>
+       </div>
+       <div class="flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-100">
+        <span class="text-sm text-gray-700">
+         URC 2022 — Utah, USA
+        </span>
+        <span class="text-sm font-semibold text-gray-900">
+         $5,000
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="personal">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Technical Skills
+     </h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-4">
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-sm font-semibold text-gray-700 mb-3">
+       Programming &amp; AI
+      </h3>
+      <div class="flex flex-wrap gap-2">
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Python
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        C/C++
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        MATLAB
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        TensorFlow/Keras
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        PyTorch
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        scikit-learn
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        OpenCV
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        TinyML
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        CNN/DNN
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Transfer learning
+       </span>
+      </div>
+     </div>
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-sm font-semibold text-gray-700 mb-3">
+       Biomedical Signal Processing
+      </h3>
+      <div class="flex flex-wrap gap-2">
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        EMG/EEG processing
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Digital filtering
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Spectral analysis
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Feature extraction &amp; fusion
+       </span>
+      </div>
+     </div>
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-sm font-semibold text-gray-700 mb-3">
+       Robotics &amp; Control
+      </h3>
+      <div class="flex flex-wrap gap-2">
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Multi-sensor fusion
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Kalman filtering
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Finite state machines (FSM)
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        PID control
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Physics-based modeling
+       </span>
+      </div>
+     </div>
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-sm font-semibold text-gray-700 mb-3">
+       Mechatronics &amp; Hardware
+      </h3>
+      <div class="flex flex-wrap gap-2">
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Scientific instrumentation design
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Sensor-actuator integration
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Power electronics
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        SolidWorks (CAD)
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Proteus (PCB design)
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        3D printing
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Jetson
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Teensy
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        ESP32
+       </span>
+       <span class="pill text-xs bg-gray-50 border border-gray-200 rounded-md px-2.5 py-1.5 text-gray-700">
+        Arduino
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div aria-hidden="true" class="border-t border-gray-100">
+   </div>
+   <section class="pt-16 pb-10" id="activities">
+    <div class="section-line pt-5 mb-8">
+     <h2 class="serif text-3xl md:text-4xl text-gray-900 mt-4">
+      Professional Activities
+     </h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-base font-semibold text-gray-700 mb-2">
+       Invited Judge
+      </h3>
+      <p class="text-sm font-medium text-gray-800 mb-3">
+       World Robot Olympiad Bangladesh 2025
+      </p>
+      <div class="space-y-2">
+       <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-gray-600 bg-gray-50 rounded-lg px-3 py-2">
+        <span>
+         National Round
+         <span class="text-xs text-gray-400">
+          · Sep 25, 2025
+         </span>
+        </span>
+        <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1esNDEEDmLYY73JX3Arg6nA0FXLVAUk3h/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+         Crest ↗
+        </a>
+       </div>
+       <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-gray-600 bg-gray-50 rounded-lg px-3 py-2">
+        <span>
+         Regional Round
+         <span class="text-xs text-gray-400">
+          · Aug 28, 2025
+         </span>
+        </span>
+        <a class="text-xs text-accent hover:underline" href="https://drive.google.com/file/d/1vnkrRVFwBQf3I4N_3w1pS8jBu77HJ181/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+         Crest ↗
+        </a>
+       </div>
+      </div>
+     </div>
+     <div class="rounded-xl border border-gray-100 p-4">
+      <h3 class="text-base font-semibold text-gray-700 mb-3">
+       Independent Learning
+      </h3>
+      <ul class="space-y-2">
+       <li class="flex gap-2 text-sm text-gray-600">
+        <span class="text-gray-300 mt-1">
+         →
+        </span>
+        <span>
+         IEEE Robotics and Automation University (RAS-U)
+         <a class="text-accent hover:underline text-xs" href="https://www.ieee-ras.org/ras-university/" rel="noopener noreferrer" target="_blank">
+          [Link]
+         </a>
+        </span>
+       </li>
+       <li class="flex gap-2 text-sm text-gray-600">
+        <span class="text-gray-300 mt-1">
+         →
+        </span>
+        <span>
+         QUT Robot Academy: Self-Paced Robotics Education
+         <a class="text-accent hover:underline text-xs" href="https://robotacademy.net.au/" rel="noopener noreferrer" target="_blank">
+          [Link]
+         </a>
+        </span>
+       </li>
+       <li class="flex gap-2 text-sm text-gray-600">
+        <span class="text-gray-300 mt-1">
+         →
+        </span>
+        <span>
+         MathWorks MATLAB Onramp:
+         <a class="text-accent hover:underline" href="https://drive.google.com/file/d/1WXXxRKbijWzgZMX38nqoNUnLN5wVjnOe/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+          ML
+         </a>
+         ,
+         <a class="text-accent hover:underline" href="https://drive.google.com/file/d/1AK0790K4ZengolxPQGmBkFqZbTgijweV/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+          DL
+         </a>
+         ,
+         <a class="text-accent hover:underline" href="https://drive.google.com/file/d/1VRA6Lm2u8hLJ4zk7Mq4dNQI7pKisUWW_/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+          RL
+         </a>
+        </span>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </section>
   </main>
-
   <!-- FOOTER -->
   <footer class="border-t border-gray-100 py-8">
-    <div
-      class="max-w-5xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-400">
-      <span>© <span id="yr"></span> MD. Zidan Talukder. All Rights Reserved.</span>
-      <div class="flex items-center gap-4">
-        <a href="mailto:talukder.zidan@gmail.com"
-          class="hover:text-accent transition-colors">talukder.zidan@gmail.com</a>
-        <a href="https://www.linkedin.com/in/md-zidan-talukder-1428581b4" target="_blank"
-          class="hover:text-accent transition-colors">LinkedIn</a>
-      </div>
+   <div class="max-w-5xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-400">
+    <span>
+     ©
+     <span id="yr">
+     </span>
+     MD. Zidan Talukder. All Rights Reserved.
+    </span>
+    <div class="flex items-center gap-4">
+     <a class="hover:text-accent transition-colors" href="mailto:talukder.zidan@gmail.com">
+      talukder.zidan@gmail.com
+     </a>
+     <a class="hover:text-accent transition-colors" href="https://www.linkedin.com/in/md-zidan-talukder-1428581b4" rel="noopener noreferrer" target="_blank">
+      LinkedIn
+     </a>
     </div>
+   </div>
   </footer>
-
   <!-- CONTACT FAB -->
-  <button id="cfab"
-    class="fixed bottom-6 right-6 z-50 bg-gray-900 text-white text-sm font-medium pl-3.5 pr-4 py-2.5 rounded-full border border-gray-800 hover:bg-gray-700 transition-colors flex items-center gap-2">
-    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 opacity-80" fill="none" viewBox="0 0 24 24"
-      stroke="currentColor" stroke-width="1.8">
-      <path stroke-linecap="round" stroke-linejoin="round"
-        d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75" />
-    </svg>
-    Contact
+  <button aria-controls="cpop" aria-expanded="false" class="fixed bottom-6 right-6 z-50 bg-gray-900 text-white text-sm font-medium pl-3.5 pr-4 py-2.5 rounded-full border border-gray-800 hover:bg-gray-700 transition-colors flex items-center gap-2" id="cfab" type="button">
+   <svg class="w-4 h-4 opacity-80" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75" stroke-linecap="round" stroke-linejoin="round">
+    </path>
+   </svg>
+   Contact
   </button>
-
-  <div id="cpop"
-    class="fab-pop fixed bottom-[4.5rem] right-6 z-50 bg-white border border-gray-200 rounded-2xl shadow-lg overflow-hidden w-64">
-    <!-- Header -->
-    <div class="px-4 py-3 border-b border-gray-100 bg-gray-50">
-      <p class="text-xs font-semibold text-gray-400 uppercase tracking-widest">Get in touch</p>
+  <div class="fab-pop fixed bottom-[4.5rem] right-6 z-50 bg-white border border-gray-200 rounded-2xl shadow-lg overflow-hidden w-64" id="cpop">
+   <!-- Header -->
+   <div class="px-4 py-3 border-b border-gray-100 bg-gray-50">
+    <p class="text-xs font-semibold text-gray-400 uppercase tracking-widest">
+     Get in touch
+    </p>
+   </div>
+   <!-- Items -->
+   <div class="p-2">
+    <a class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group" href="mailto:talukder.zidan@gmail.com">
+     <span class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
+      <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+      </svg>
+     </span>
+     <div class="min-w-0">
+      <p class="text-xs text-gray-400 leading-none mb-0.5">
+       Email
+      </p>
+      <p class="text-sm text-gray-700 font-medium truncate">
+       talukder.zidan@gmail.com
+      </p>
+     </div>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group" href="tel:+33687215617">
+     <span class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
+      <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+      </svg>
+     </span>
+     <div>
+      <p class="text-xs text-gray-400 leading-none mb-0.5">
+       Phone
+      </p>
+      <p class="text-sm text-gray-700 font-medium">
+       +33 6 87 21 56 17
+      </p>
+     </div>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group" href="https://www.linkedin.com/in/md-zidan-talukder-1428581b4" rel="noopener noreferrer" target="_blank">
+     <span class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
+      <svg class="w-4 h-4 text-gray-500" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
+       </path>
+      </svg>
+     </span>
+     <div>
+      <p class="text-xs text-gray-400 leading-none mb-0.5">
+       LinkedIn
+      </p>
+      <p class="text-sm text-gray-700 font-medium">
+       md-zidan-talukder
+      </p>
+     </div>
+    </a>
+    <div class="flex items-center gap-3 px-3 py-2.5 rounded-xl">
+     <span class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0">
+      <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+       <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+      </svg>
+     </span>
+     <div>
+      <p class="text-xs text-gray-400 leading-none mb-0.5">
+       Location
+      </p>
+      <p class="text-sm text-gray-500 font-medium">
+       Strasbourg, France
+      </p>
+     </div>
     </div>
-    <!-- Items -->
-    <div class="p-2">
-      <a href="mailto:talukder.zidan@gmail.com"
-        class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group">
-        <span
-          class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-500" fill="none" viewBox="0 0 24 24"
-            stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round"
-              d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75" />
-          </svg>
-        </span>
-        <div class="min-w-0">
-          <p class="text-xs text-gray-400 leading-none mb-0.5">Email</p>
-          <p class="text-sm text-gray-700 font-medium truncate">talukder.zidan@gmail.com</p>
-        </div>
-      </a>
-
-      <a href="tel:+8801778783394"
-        class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group">
-        <span
-          class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-500" fill="none" viewBox="0 0 24 24"
-            stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round"
-              d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
-          </svg>
-        </span>
-        <div>
-          <p class="text-xs text-gray-400 leading-none mb-0.5">Phone / WhatsApp</p>
-          <p class="text-sm text-gray-700 font-medium">+880 1778 783 394</p>
-        </div>
-      </a>
-
-      <a href="https://www.linkedin.com/in/md-zidan-talukder-1428581b4" target="_blank"
-        class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors group">
-        <span
-          class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0 group-hover:bg-gray-200 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
-            <path
-              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-          </svg>
-        </span>
-        <div>
-          <p class="text-xs text-gray-400 leading-none mb-0.5">LinkedIn</p>
-          <p class="text-sm text-gray-700 font-medium">md-zidan-talukder</p>
-        </div>
-      </a>
-
-      <div class="flex items-center gap-3 px-3 py-2.5 rounded-xl">
-        <span class="w-8 h-8 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-400" fill="none" viewBox="0 0 24 24"
-            stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
-            <path stroke-linecap="round" stroke-linejoin="round"
-              d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
-          </svg>
-        </span>
-        <div>
-          <p class="text-xs text-gray-400 leading-none mb-0.5">Location</p>
-          <p class="text-sm text-gray-500 font-medium">Dhaka, Bangladesh</p>
-        </div>
-      </div>
-    </div>
+   </div>
   </div>
-
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
-
-    // Mobile menu
-    document.getElementById('menuBtn').addEventListener('click', function () {
-      var m = document.getElementById('mobileMenu');
-      m.classList.toggle('hidden');
-      m.classList.toggle('flex');
+   document.getElementById('yr').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function setMenu(open) {
+      mobileMenu.classList.toggle('hidden', !open);
+      mobileMenu.classList.toggle('flex', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    }
+    menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    const fab = document.getElementById('cfab'), pop = document.getElementById('cpop');
+    function setContact(open) {
+      pop.classList.toggle('open', open);
+      fab.setAttribute('aria-expanded', String(open));
+    }
+    fab.addEventListener('click', e => { e.stopPropagation(); setContact(!pop.classList.contains('open')); });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('#cpop') && !e.target.closest('#cfab')) setContact(false);
+      if (!e.target.closest('#mobileMenu') && !e.target.closest('#menuBtn')) setMenu(false);
     });
-
-    // FAB
-    var fab = document.getElementById('cfab'), pop = document.getElementById('cpop');
-    fab.addEventListener('click', function (e) { e.stopPropagation(); pop.classList.toggle('open'); });
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest('#cpop') && !e.target.closest('#cfab')) pop.classList.remove('open');
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { setContact(false); setMenu(false); }
     });
-
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        var t = document.querySelector(a.getAttribute('href'));
-        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-      });
-    });
-
-    // Active nav highlight on scroll
-    var sections = document.querySelectorAll('section[id]');
-    var navLinks = document.querySelectorAll('.nav-link');
-    window.addEventListener('scroll', function () {
-      var pos = window.scrollY + 80;
-      sections.forEach(function (s) {
-        if (pos >= s.offsetTop && pos < s.offsetTop + s.offsetHeight) {
-          navLinks.forEach(function (l) { l.classList.remove('active'); });
-          var active = document.querySelector('.nav-link[href="#' + s.id + '"]');
-          if (active) active.classList.add('active');
-        }
-      });
-    });
-
-    // ── GALLERY ──────────────────────────────────────────────
-    var allItems = Array.from(document.querySelectorAll('.gallery-item'));
-
-    // Build data array from DOM for lightbox
-    var galleryData = allItems.map(function (el) {
-      return {
-        src: el.querySelector('img').src,
-        alt: el.querySelector('img').alt,
-        title: el.dataset.title,
-        desc: el.dataset.desc
-      };
-    });
-
-    // Visible items (changes with filter)
-    var visibleData = galleryData.slice();
-    var currentIndex = 0;
-
-    // Filter
-    function filterGallery(cat) {
-      // Update button styles
-      document.querySelectorAll('.gallery-filter-btn').forEach(function (btn) {
-        if (btn.dataset.filter === cat) {
-          btn.classList.add('active-filter', 'bg-gray-900', 'text-white', 'border-gray-900');
-          btn.classList.remove('text-gray-500', 'border-gray-200');
-        } else {
-          btn.classList.remove('active-filter', 'bg-gray-900', 'text-white', 'border-gray-900');
-          btn.classList.add('text-gray-500', 'border-gray-200');
-        }
-      });
-
-      visibleData = [];
-      allItems.forEach(function (el, i) {
-        var show = cat === 'all' || el.dataset.category === cat;
-        el.style.display = show ? '' : 'none';
-        if (show) visibleData.push(galleryData[i]);
+    const sections = [...document.querySelectorAll('main > section[id]')];
+    const navLinks = [...document.querySelectorAll('.nav-link')];
+    function updateNav() {
+      const pos = window.scrollY + document.querySelector('header').offsetHeight + 20;
+      let current = sections[0].id;
+      sections.forEach(section => { if (section.offsetTop <= pos) current = section.id; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = 'activities';
+      const group = { funding: 'achievements', activities: 'personal' };
+      const activeId = group[current] || current;
+      navLinks.forEach(link => {
+        const active = link.getAttribute('href') === '#' + activeId;
+        link.classList.toggle('active', active);
+        if (active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
       });
     }
-
-    // Lightbox
-    var lb = document.getElementById('lightbox');
-
-    function openLightbox(idx) {
-      // idx refers to allItems index; map to visibleData
-      var item = allItems[idx];
-      var visIdx = visibleData.findIndex(function (d) { return d.src === item.querySelector('img').src; });
-      currentIndex = visIdx >= 0 ? visIdx : 0;
-      renderLightbox();
-      lb.classList.remove('hidden');
-      lb.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function renderLightbox() {
-      var d = visibleData[currentIndex];
-      document.getElementById('lbImg').src = d.src;
-      document.getElementById('lbImg').alt = d.alt;
-      document.getElementById('lbTitle').textContent = d.title;
-      document.getElementById('lbDesc').textContent = d.desc;
-      document.getElementById('lbCounter').textContent = (currentIndex + 1) + ' / ' + visibleData.length;
-    }
-
-    function closeLightbox() {
-      lb.classList.add('hidden');
-      lb.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    function closeLightboxOnBackdrop(e) {
-      if (e.target === lb) closeLightbox();
-    }
-
-    function shiftLightbox(dir) {
-      currentIndex = (currentIndex + dir + visibleData.length) % visibleData.length;
-      renderLightbox();
-    }
-
-    // Keyboard nav
-    document.addEventListener('keydown', function (e) {
-      if (lb.classList.contains('hidden')) return;
-      if (e.key === 'ArrowRight') shiftLightbox(1);
-      if (e.key === 'ArrowLeft') shiftLightbox(-1);
-      if (e.key === 'Escape') closeLightbox();
-    });
+    window.addEventListener('scroll', updateNav, {passive: true});
+    window.addEventListener('resize', updateNav);
+    updateNav();
   </script>
-</body>
-
+ </body>
 </html>
